@@ -1,0 +1,50 @@
+# 📚 What I Learned from This Project
+
+This was a small and fun frontend project — but while building it, I ended up learning quite a lot about how space missions are planned.
+
+---
+
+### 🚀 Different Reasons for Launching Satellites
+I learned that satellites are launched for many different purposes:
+- **Earth Observation & Imaging** — monitoring land, oceans, and climate.
+- **Weather Monitoring** — tracking storms and forecasting weather.
+- **Navigation (GPS)** — providing location and timing services.
+- **Scientific Research** — studying space, Earth, and even the Sun.
+- **Military / Surveillance** — defense and security operations.
+- **Deep Space / Planetary** — exploring beyond Earth.
+- **Suborbital / Space Tourism** — short space trips for experiments or passengers.
+
+---
+
+### 🪐 Understanding Orbits
+Not all satellites go to the same orbit — each orbit serves specific needs:
+- **Low Earth Orbit (LEO)** — close to Earth, great for imaging and comms.
+- **Medium Earth Orbit (MEO)** — used for navigation systems like GPS.
+- **Geostationary Orbit (GEO)** — perfect for weather and telecoms.
+- **Sun-Synchronous Orbit (SSO)** — passes over the same spot at the same local time, great for Earth observation.
+- **Polar Orbit** — covers the whole globe as Earth rotates.
+- **Highly Elliptical, Heliocentric, TLI** — for special research or deep space missions.
+
+I realized the choice of orbit is **never random** — it’s directly tied to the mission goal.
+
+---
+
+### 🚀 Rockets and Their Capabilities
+Different rockets are designed for different orbits:
+- Some rockets are optimized for **low orbits**.
+- Others can reach **deep space** or high-energy orbits.
+- Rocket choice depends on **payload size**, **destination orbit**, and **mission type**.
+
+---
+
+### 🌍 Launch Sites and Their Locations
+Launch sites aren’t picked just for convenience:
+- Sites near the equator (like Cape Canaveral) take advantage of Earth’s rotation for efficiency.
+- Sites at higher latitudes (like Vandenberg) are better for polar or sun-synchronous orbits.
+- Each site has **geographical** and **mission-specific** advantages.
+
+---
+
+### 💡 Overall Takeaway
+Even for a basic frontend app, this project gave me a better understanding of **how space missions are planned** — from the mission’s purpose to orbit selection, rocket choice, and launch site.  
+It showed me that space launches are a **carefully coordinated chain of decisions**, not just a rocket going up.
