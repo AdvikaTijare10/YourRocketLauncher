@@ -34,8 +34,6 @@ A simple interactive web app to choose a rocket launch purpose, orbit, rocket ty
 
 ---
 
-## ⚠ Notes
-- This is a pure frontend app — your API key will be visible in the browser.
-- For real deployments, use a backend proxy to keep the key private.
+
 
 ---
